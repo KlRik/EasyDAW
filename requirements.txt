@@ -1,0 +1,21 @@
+pygame==2.5.2
+numpy==1.24.3
+PyQt5==5.15.9
+СТРУКТРУРА ПРОЕКТА
+
+EasyDAW/
+├── main.py              # Точка входа
+├── ui/                  # Графический интерфейс
+│   ├── main_window.py   # Главное окно
+│   ├── piano_roll.py    # Пианоролл
+│   ├── piano_keyboard.py # Виртуальное пианино
+│   ├── mixer.py         # Микшер
+│   └── file_handler.py  # Файловый менеджер
+├── audio/               # Аудио система
+│   ├── sound_generator.py
+│   └── midi_handler.py
+├── core/                # Бизнес-логика
+│   ├── track.py
+│   └── daw_engine.py
+└── utils/               # Вспомогательные модули
+    └── constants.py
